@@ -1,0 +1,137 @@
+/* ── GLOBAL STYLES ── */
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: #333;
+    padding: 20px;
+}
+
+/* ── CONTAINER CUSTOM CARD (Glassmorphism Light) ── */
+.card-custom {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    max-width: 600px;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.width-control {
+    display: none; /* Controlled by JS */
+}
+
+/* Start Screen Decorative Icon */
+.icon-box {
+    width: 80px;
+    height: 80px;
+    background: #eef2ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ── TYPOGRAPHY ── */
+.text-dark-blue {
+    color: #1e293b;
+    line-height: 1.4;
+}
+
+/* ── TIMER BADGE ── */
+.timer-badge {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    padding: 6px 16px;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.3s ease;
+}
+
+.timer-badge.danger {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    animation: pulse 1s infinite;
+}
+
+/* ── QUIZ OPTIONS (Custom Checkboxes) ── */
+.options-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option-item {
+    position: relative;
+    border: 2px solid #e2e8f0;
+    border-radius: 12px;
+    padding-left: 20px;
+    margin-left: 0 !important;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.option-item:hover {
+    border-color: #3b82f6;
+    background-color: #f8fafc;
+    transform: translateY(-2px);
+}
+
+/* Highlight style when inner radio is checked */
+.option-item:has(.form-check-input:checked) {
+    border-color: #3b82f6;
+    background-color: #eff6ff;
+    box-shadow: 0 4px 12px rgba(59, 130, 246, 0.1);
+}
+
+.option-item .form-check-input {
+    margin-top: 1.15rem;
+    cursor: pointer;
+}
+
+.option-item .form-check-label {
+    cursor: pointer;
+    color: #475569;
+    font-weight: 500;
+}
+
+/* ── BUTTONS ── */
+.btn-gradient {
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    color: white;
+    border: none;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.btn-gradient:hover {
+    color: white;
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.btn-primary {
+    background-color: #3b82f6;
+    border-color: #3b82f6;
+}
+
+.btn-primary:hover {
+    background-color: #2563eb;
+    border-color: #2563eb;
+}
+
+#submit {
+    display: none; /* Controlled by JS */
+}
+
+/* ── ANIMATIONS ── */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.04); }
+    100% { transform: scale(1); }
+}
